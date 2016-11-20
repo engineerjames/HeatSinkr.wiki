@@ -3,5 +3,5 @@ HeatSinkr is an extensible library that allows for quick and easy analysis of in
 <p>
 Heatsink types currently available for analysis:
 <ul>
-<li>Plate fin</li>
+<li>[Plate Fin](https://github.com/engineerjames/HeatSinkr/wiki/Plate-Fin-Heatsink)</li>
 </ul>
